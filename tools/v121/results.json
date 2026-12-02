@@ -1,0 +1,2152 @@
+{
+  "version": "1.2.1",
+  "issue": 20,
+  "dateJST": "2026-12-01",
+  "baseCommit": "005eb7cdd01c46dd44823ec1d36131c57aca3ae7",
+  "sourceSHA256": {
+    "index-v121.html": "35fe51087418ca28de733725444c2def63d0a93b3080109f7037fadaf9784475",
+    "tests/regression-v121-layout.test.cjs": "dc06deaf113391f78e0dddac0e3733baddb55b5213edad669aabcf4d9c575a99",
+    "tests/book-search-v121.live.cjs": "9ee4e948d7c68b70110330a93b1d184bd65d4d528453bb0157d62d4b620419be",
+    "tests/migration-v121.test.cjs": "8e5ad3c6cba0e42231e995c273f132f4b67a12809e726f602f24b24b230db53e",
+    "tests/connection-v121.real.cjs": "5748fa47d97e4b7ade4558eae3a24736ff0b57f2293244c880795bafa114cdf3",
+    "tests/regression-v121-personal.test.cjs": "06f1aa13715fa2a736198cc87d2054a89bdf4ce43e0859cead20eaaccb46ba72",
+    "tests/discovery-v121.test.cjs": "ab863568e3c9ac0d20c4a804e8f9d269bb83b33a24860889cc79ca8cfbd8389a",
+    "tests/covers-v121.test.cjs": "4d79c73eb2985f40d10d7fa88ddd89534ef00ddbc07dd5653ff3f8ee1ba6c763",
+    "tests/regression-v121-improvements.test.cjs": "cd26e700122865206f7988378ea117a3dd56c0277f42e876123fb5cef694ebc9",
+    "tests/search-v121.helpers.cjs": "c0a54e6e930aad9c329151e02d3a27403619c174738879b27c741d2e7e75a52f",
+    "tests/search-v121.test.cjs": "5ee123d05c4bdee0e528164694c02a59121652f4b2c13567bc07d507f2c0cd30",
+    "tests/reproduction-v121.test.cjs": "79d8c64c237ac3b4e6dd76b894fde6f9f0357286009c987187ea312d3c40d59d",
+    "tests/cloud-v121.test.cjs": "f02f39788715c9c769d814ed54ab4e8d407374972dd8e49200d39a34d00e271c",
+    "playwright.v121-connection.config.cjs": "147347821c7a4e3d91ebd6ad5539b459e2ccf71545ad65cea86f58671de2ecc8",
+    "playwright.v121.config.cjs": "7f903c217751266c816c5a7e987e8f6f3f75dc46245f1400533e724fd2040a1c",
+    "playwright.v121-live.config.cjs": "82a6a53819997141f33474fef5342ce8e9f53e6172a31cba3d0c9f60127fea0c"
+  },
+  "mockBrowser": {
+    "stats": {
+      "startTime": "2026-12-01T08:15:52.457Z",
+      "duration": 1562630.418,
+      "expected": 564,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "counts": [
+      {
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 188
+      },
+      {
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 188
+      },
+      {
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 188
+      }
+    ],
+    "casesByFile": [
+      {
+        "file": "cloud-v121.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 20
+      },
+      {
+        "file": "cloud-v121.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 20
+      },
+      {
+        "file": "cloud-v121.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 20
+      },
+      {
+        "file": "covers-v121.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 20
+      },
+      {
+        "file": "covers-v121.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 20
+      },
+      {
+        "file": "covers-v121.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 20
+      },
+      {
+        "file": "discovery-v121.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 42
+      },
+      {
+        "file": "discovery-v121.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 42
+      },
+      {
+        "file": "discovery-v121.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 42
+      },
+      {
+        "file": "migration-v121.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 6
+      },
+      {
+        "file": "migration-v121.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 6
+      },
+      {
+        "file": "migration-v121.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 6
+      },
+      {
+        "file": "regression-v121-improvements.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 18
+      },
+      {
+        "file": "regression-v121-improvements.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 18
+      },
+      {
+        "file": "regression-v121-improvements.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 18
+      },
+      {
+        "file": "regression-v121-layout.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 26
+      },
+      {
+        "file": "regression-v121-layout.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 26
+      },
+      {
+        "file": "regression-v121-layout.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 26
+      },
+      {
+        "file": "regression-v121-personal.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 28
+      },
+      {
+        "file": "regression-v121-personal.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 28
+      },
+      {
+        "file": "regression-v121-personal.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 28
+      },
+      {
+        "file": "reproduction-v121.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 1
+      },
+      {
+        "file": "reproduction-v121.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 1
+      },
+      {
+        "file": "reproduction-v121.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 1
+      },
+      {
+        "file": "search-v121.test.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 27
+      },
+      {
+        "file": "search-v121.test.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 27
+      },
+      {
+        "file": "search-v121.test.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 27
+      }
+    ],
+    "evidence": [
+      {
+        "project": "phone-chromium",
+        "title": "legacy 30s budget is exhausted by NDL 12s plus serial Open Library edition timeouts",
+        "attachment": "legacy-30s-trace",
+        "data": {
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v12.html",
+              "time": 1796113050605
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113050619
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113050662
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113050663
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113050663
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113050676
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113050850
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113050857
+            },
+            {
+              "url": "https://openlibrary.org/works/OL1W/editions.json?limit=50",
+              "time": 1796113051864
+            },
+            {
+              "url": "https://openlibrary.org/works/OL2W/editions.json?limit=50",
+              "time": 1796113052732
+            },
+            {
+              "url": "https://openlibrary.org/works/OL3W/editions.json?limit=50",
+              "time": 1796113052736
+            }
+          ],
+          "message": "30秒で候補の確認を終了しました。 NDLサーチ：タイムアウト（12秒）",
+          "metadataRequests": 5
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "legacy 30s budget is exhausted by NDL 12s plus serial Open Library edition timeouts",
+        "attachment": "legacy-30s-trace",
+        "data": {
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v12.html",
+              "time": 1796113665270
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113665290
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113665494
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113665494
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113665494
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113665507
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113668004
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113668027
+            },
+            {
+              "url": "https://openlibrary.org/works/OL1W/editions.json?limit=50",
+              "time": 1796113669030
+            },
+            {
+              "url": "https://openlibrary.org/works/OL2W/editions.json?limit=50",
+              "time": 1796113669896
+            },
+            {
+              "url": "https://openlibrary.org/works/OL3W/editions.json?limit=50",
+              "time": 1796113669901
+            }
+          ],
+          "message": "30秒で候補の確認を終了しました。 NDLサーチ：タイムアウト（12秒）",
+          "metadataRequests": 5
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "legacy 30s budget is exhausted by NDL 12s plus serial Open Library edition timeouts",
+        "attachment": "legacy-30s-trace",
+        "data": {
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v12.html",
+              "time": 1796114387978
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796114388002
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796114388283
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796114388283
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796114388283
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796114388289
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796114391088
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796114391153
+            },
+            {
+              "url": "https://openlibrary.org/works/OL1W/editions.json?limit=50",
+              "time": 1796114392110
+            },
+            {
+              "url": "https://openlibrary.org/works/OL2W/editions.json?limit=50",
+              "time": 1796114393017
+            },
+            {
+              "url": "https://openlibrary.org/works/OL3W/editions.json?limit=50",
+              "time": 1796114393021
+            }
+          ],
+          "message": "30秒で候補の確認を終了しました。 NDLサーチ：タイムアウト（12秒）",
+          "metadataRequests": 5
+        }
+      },
+      {
+        "project": "phone-chromium",
+        "title": "legacy reproduction: NDL 12s timeout reaches Open Library but zero Japanese hits leaves Essentialism absent",
+        "attachment": "legacy-provider-evidence",
+        "data": {
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v12.html",
+              "time": 1796113052844
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113052863
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113052907
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113052907
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113052907
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113052926
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113053083
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113053087
+            }
+          ],
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:17:45.080Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "error",
+              "reason": "タイムアウト（12秒）",
+              "ms": 12000
+            },
+            {
+              "time": "2026-12-01T08:17:45.181Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "response",
+              "reason": "正常応答（キャッシュを含む）",
+              "ms": 101
+            }
+          ]
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "legacy reproduction: NDL 12s timeout reaches Open Library but zero Japanese hits leaves Essentialism absent",
+        "attachment": "legacy-provider-evidence",
+        "data": {
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v12.html",
+              "time": 1796113670172
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113670197
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113670430
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113670430
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113670430
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113670440
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113673012
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113673030
+            }
+          ],
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:28:05.010Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "error",
+              "reason": "タイムアウト（12秒）",
+              "ms": 12001
+            },
+            {
+              "time": "2026-12-01T08:28:05.113Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "response",
+              "reason": "正常応答（キャッシュを含む）",
+              "ms": 103
+            }
+          ]
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "legacy reproduction: NDL 12s timeout reaches Open Library but zero Japanese hits leaves Essentialism absent",
+        "attachment": "legacy-provider-evidence",
+        "data": {
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v12.html",
+              "time": 1796114393386
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796114393409
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796114393697
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796114393697
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796114393697
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796114393700
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796114396341
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796114396363
+            }
+          ],
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:40:08.337Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "error",
+              "reason": "タイムアウト（12秒）",
+              "ms": 12001
+            },
+            {
+              "time": "2026-12-01T08:40:08.476Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "response",
+              "reason": "正常応答（キャッシュを含む）",
+              "ms": 139
+            }
+          ]
+        }
+      },
+      {
+        "project": "phone-chromium",
+        "title": "all sources hanging finish within the overall 18s bound and preserve the keyword",
+        "attachment": "deadline-metrics",
+        "data": {
+          "simulatedMs": 18111,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:8777/index-v121.html",
+              "time": 1796113066895
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113066910
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113066952
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113066953
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113066953
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113066964
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113067138
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113067148
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC&dpid=iss-ndl-opac&cnt=20&idx=1",
+              "time": 1796113067150
+            }
+          ]
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "all sources hanging finish within the overall 18s bound and preserve the keyword",
+        "attachment": "deadline-metrics",
+        "data": {
+          "simulatedMs": 18109,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:8777/index-v121.html",
+              "time": 1796113729496
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113729554
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113729812
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113729812
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113729812
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113729820
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113732419
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113732504
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC&dpid=iss-ndl-opac&cnt=20&idx=1",
+              "time": 1796113732506
+            }
+          ]
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "all sources hanging finish within the overall 18s bound and preserve the keyword",
+        "attachment": "deadline-metrics",
+        "data": {
+          "simulatedMs": 18109,
+          "requests": [
+            {
+              "url": "http://127.0.0.1:8777/index-v121.html",
+              "time": 1796114454182
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796114454202
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796114454496
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796114454496
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796114454496
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796114454504
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796114457114
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796114457156
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E5%85%A8%E4%BD%93%E4%B8%8A%E9%99%90%E6%A4%9C%E8%A8%BC&dpid=iss-ndl-opac&cnt=20&idx=1",
+              "time": 1796114457160
+            }
+          ]
+        }
+      },
+      {
+        "project": "phone-chromium",
+        "title": "wall-clock reproduction keeps the NDL 12s deadline while an independently verified ISBN candidate is available early",
+        "attachment": "wall-clock-search-metrics",
+        "data": {
+          "firstCandidateMs": 181,
+          "totalMs": 12581,
+          "metadataRequests": 4,
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v121.html",
+              "time": 1796113072844
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113072857
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113072890
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113072890
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113072890
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113072899
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113073078
+            },
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "time": 1796113073079
+            },
+            {
+              "url": "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+              "time": 1796113073147
+            },
+            {
+              "url": "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1",
+              "time": 1796113073152
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113074270
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&dpid=iss-ndl-opac&cnt=20&idx=1",
+              "time": 1796113085070
+            }
+          ]
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "wall-clock reproduction keeps the NDL 12s deadline while an independently verified ISBN candidate is available early",
+        "attachment": "wall-clock-search-metrics",
+        "data": {
+          "firstCandidateMs": 2619,
+          "totalMs": 14560,
+          "metadataRequests": 4,
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v121.html",
+              "time": 1796113750653
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796113750676
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796113750910
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796113750910
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796113750910
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796113750912
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796113753420
+            },
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "time": 1796113753423
+            },
+            {
+              "url": "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+              "time": 1796113753536
+            },
+            {
+              "url": "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1",
+              "time": 1796113753544
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796113754636
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&dpid=iss-ndl-opac&cnt=20&idx=1",
+              "time": 1796113765421
+            }
+          ]
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "wall-clock reproduction keeps the NDL 12s deadline while an independently verified ISBN candidate is available early",
+        "attachment": "wall-clock-search-metrics",
+        "data": {
+          "firstCandidateMs": 2781,
+          "totalMs": 14725,
+          "metadataRequests": 4,
+          "calls": [
+            {
+              "url": "http://127.0.0.1:8777/index-v121.html",
+              "time": 1796114476382
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-ui.mjs",
+              "time": 1796114476406
+            },
+            {
+              "url": "http://127.0.0.1:8777/firebase-v12-config.mjs",
+              "time": 1796114476688
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-firebase.mjs",
+              "time": 1796114476690
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-controller.mjs",
+              "time": 1796114476691
+            },
+            {
+              "url": "http://127.0.0.1:8777/cloud/v12-data.mjs",
+              "time": 1796114476699
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+              "time": 1796114479374
+            },
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "time": 1796114479376
+            },
+            {
+              "url": "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+              "time": 1796114479485
+            },
+            {
+              "url": "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1",
+              "time": 1796114479495
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "time": 1796114480585
+            },
+            {
+              "url": "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&dpid=iss-ndl-opac&cnt=20&idx=1",
+              "time": 1796114491378
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sdkEmulator": {
+    "stats": {
+      "startTime": "2026-12-01T08:42:36.681Z",
+      "duration": 41484.655,
+      "expected": 9,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "counts": [
+      {
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 3
+      },
+      {
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 3
+      },
+      {
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 3
+      }
+    ],
+    "casesByFile": [
+      {
+        "file": "connection-v121.real.cjs",
+        "project": "phone-chromium",
+        "status": "passed",
+        "count": 3
+      },
+      {
+        "file": "connection-v121.real.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 3
+      },
+      {
+        "file": "connection-v121.real.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 3
+      }
+    ],
+    "evidence": []
+  },
+  "liveBookMetadata": {
+    "stats": {
+      "startTime": "2026-12-01T08:43:47.369Z",
+      "duration": 69286.46999999999,
+      "expected": 6,
+      "skipped": 2,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "counts": [
+      {
+        "project": "iphone-webkit",
+        "status": "skipped",
+        "count": 1
+      },
+      {
+        "project": "ipad-webkit",
+        "status": "skipped",
+        "count": 1
+      },
+      {
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 3
+      },
+      {
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 3
+      }
+    ],
+    "casesByFile": [
+      {
+        "file": "book-search-v121.live.cjs",
+        "project": "iphone-webkit",
+        "status": "skipped",
+        "count": 1
+      },
+      {
+        "file": "book-search-v121.live.cjs",
+        "project": "ipad-webkit",
+        "status": "skipped",
+        "count": 1
+      },
+      {
+        "file": "book-search-v121.live.cjs",
+        "project": "iphone-webkit",
+        "status": "passed",
+        "count": 3
+      },
+      {
+        "file": "book-search-v121.live.cjs",
+        "project": "ipad-webkit",
+        "status": "passed",
+        "count": 3
+      }
+    ],
+    "evidence": [
+      {
+        "project": "iphone-webkit",
+        "title": "exact ISBN via actual openBD",
+        "attachment": "live-book-evidence",
+        "data": {
+          "scenario": {
+            "name": "exact ISBN via actual openBD",
+            "text": "9784761270438",
+            "kind": "isbn",
+            "provider": "openbd",
+            "source": "openbd"
+          },
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "McKeown,Greg 高橋,璃子,1979-",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "openbd",
+              "confirmedSources": []
+            }
+          ],
+          "providers": "openBD：候補 1件（同一ISBNは統合）",
+          "metadataRequests": 1,
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:43:55.139Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 1/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:43:55.892Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 1 / 表示可能 1",
+              "ms": 754
+            }
+          ],
+          "localBooks": 0,
+          "oldKey": null,
+          "newKey": null,
+          "firstCandidateMs": 2019,
+          "totalMs": 2049,
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "note": "Candidate page served at Pages origin; real book metadata except explicitly simulated SRU stall. No actual iPhone Safari or Firebase writes."
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "exact ISBN via actual openBD",
+        "attachment": "live-book-observation",
+        "data": {
+          "scenario": {
+            "name": "exact ISBN via actual openBD",
+            "text": "9784761270438",
+            "kind": "isbn",
+            "provider": "openbd",
+            "source": "openbd"
+          },
+          "requests": [
+            "https://growth1invest-bot.github.io/minna-no-hondana/index-v121.html",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-ui.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/firebase-v12-config.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-firebase.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-controller.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-data.mjs",
+            "https://api.openbd.jp/v1/get?isbn=9784761270438",
+            "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+            "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1"
+          ],
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "start": 1796114631670,
+          "ndlSuppressedAfterObserved429": true,
+          "elapsedMs": 4436,
+          "status": "passed",
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "McKeown,Greg 高橋,璃子,1979-",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "openbd",
+              "confirmedSources": []
+            }
+          ],
+          "providers": "openBD：候補 1件（同一ISBNは統合）",
+          "metadataRequests": 1
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "exact ISBN via actual openBD",
+        "attachment": "live-book-evidence",
+        "data": {
+          "scenario": {
+            "name": "exact ISBN via actual openBD",
+            "text": "9784761270438",
+            "kind": "isbn",
+            "provider": "openbd",
+            "source": "openbd"
+          },
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "McKeown,Greg 高橋,璃子,1979-",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "openbd",
+              "confirmedSources": []
+            }
+          ],
+          "providers": "openBD：候補 1件（同一ISBNは統合）",
+          "metadataRequests": 1,
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:44:30.174Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 1/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:30.559Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 1 / 表示可能 1",
+              "ms": 388
+            }
+          ],
+          "localBooks": 0,
+          "oldKey": null,
+          "newKey": null,
+          "firstCandidateMs": 1078,
+          "totalMs": 1103,
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "note": "Candidate page served at Pages origin; real book metadata except explicitly simulated SRU stall. No actual iPhone Safari or Firebase writes."
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "exact ISBN via actual openBD",
+        "attachment": "live-book-observation",
+        "data": {
+          "scenario": {
+            "name": "exact ISBN via actual openBD",
+            "text": "9784761270438",
+            "kind": "isbn",
+            "provider": "openbd",
+            "source": "openbd"
+          },
+          "requests": [
+            "https://growth1invest-bot.github.io/minna-no-hondana/index-v121.html",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-ui.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/firebase-v12-config.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-firebase.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-controller.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-data.mjs",
+            "https://api.openbd.jp/v1/get?isbn=9784761270438",
+            "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+            "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1"
+          ],
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "start": 1796114666939,
+          "ndlSuppressedAfterObserved429": true,
+          "elapsedMs": 3750,
+          "status": "passed",
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "McKeown,Greg 高橋,璃子,1979-",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "openbd",
+              "confirmedSources": []
+            }
+          ],
+          "providers": "openBD：候補 1件（同一ISBNは統合）",
+          "metadataRequests": 1
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "author via auto, catalog and actual ISBN verification",
+        "attachment": "live-book-evidence",
+        "data": {
+          "scenario": {
+            "name": "author via auto, catalog and actual ISBN verification",
+            "text": "Greg McKeown",
+            "kind": "inauthor",
+            "provider": "auto",
+            "source": "catalog"
+          },
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：通信エラー（接続またはCORS）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持Open Library：タイムアウト（5秒）・取得済み候補は保持",
+          "metadataRequests": 7,
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:44:00.482Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 1/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:00.484Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 2/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:00.646Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "通信エラー（接続またはCORS）",
+              "ms": 165
+            },
+            {
+              "time": "2026-12-01T08:44:00.647Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 3/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:00.904Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 1 / 表示可能 1",
+              "ms": 421
+            },
+            {
+              "time": "2026-12-01T08:44:01.747Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 4/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:01.982Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 5/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:01.987Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "通信エラー（接続またはCORS）",
+              "ms": 1340
+            },
+            {
+              "time": "2026-12-01T08:44:03.947Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 6/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:05.047Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 7/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:05.648Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "タイムアウト（5秒）",
+              "ms": 5001
+            }
+          ],
+          "localBooks": 0,
+          "oldKey": null,
+          "newKey": null,
+          "firstCandidateMs": 1231,
+          "totalMs": 6612,
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL17043626W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL21745872W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=20&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "note": "Candidate page served at Pages origin; real book metadata except explicitly simulated SRU stall. No actual iPhone Safari or Firebase writes."
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "author via auto, catalog and actual ISBN verification",
+        "attachment": "live-book-observation",
+        "data": {
+          "scenario": {
+            "name": "author via auto, catalog and actual ISBN verification",
+            "text": "Greg McKeown",
+            "kind": "inauthor",
+            "provider": "auto",
+            "source": "catalog"
+          },
+          "requests": [
+            "https://growth1invest-bot.github.io/minna-no-hondana/index-v121.html",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-ui.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/firebase-v12-config.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-firebase.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-controller.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-data.mjs",
+            "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=creator%3D%22Greg+McKeown%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+            "https://api.openbd.jp/v1/get?isbn=9784761270438",
+            "https://openlibrary.org/search.json?author=Greg+McKeown&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+            "https://openlibrary.org/works/OL17043626W/editions.json?limit=50",
+            "https://ndlsearch.ndl.go.jp/api/opensearch?creator=Greg+McKeown&dpid=iss-ndl-opac&cnt=20&idx=1",
+            "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+            "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1",
+            "https://openlibrary.org/works/OL21745872W/editions.json?limit=50",
+            "https://openlibrary.org/search.json?author=Greg+McKeown&offset=20&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date"
+          ],
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL17043626W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL21745872W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=20&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "start": 1796114637485,
+          "ndlSuppressedAfterObserved429": true,
+          "elapsedMs": 8563,
+          "status": "passed",
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：通信エラー（接続またはCORS）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持Open Library：タイムアウト（5秒）・取得済み候補は保持",
+          "metadataRequests": 7
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "author via auto, catalog and actual ISBN verification",
+        "attachment": "live-book-evidence",
+        "data": {
+          "scenario": {
+            "name": "author via auto, catalog and actual ISBN verification",
+            "text": "Greg McKeown",
+            "kind": "inauthor",
+            "provider": "auto",
+            "source": "catalog"
+          },
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：通信エラー（接続またはCORS）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持Open Library：該当する版なし（取得書誌 21件）",
+          "metadataRequests": 8,
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:44:35.180Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 1/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:35.181Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 2/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:35.286Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "通信エラー（接続またはCORS）",
+              "ms": 108
+            },
+            {
+              "time": "2026-12-01T08:44:35.287Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 3/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:35.644Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 1 / 表示可能 1",
+              "ms": 463
+            },
+            {
+              "time": "2026-12-01T08:44:36.387Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 4/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:36.680Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 5/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:36.684Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "通信エラー（接続またはCORS）",
+              "ms": 1398
+            },
+            {
+              "time": "2026-12-01T08:44:37.487Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 6/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:38.587Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 7/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:39.687Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 8/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:39.933Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 21 / 表示可能 0",
+              "ms": 4646
+            }
+          ],
+          "localBooks": 0,
+          "oldKey": null,
+          "newKey": null,
+          "firstCandidateMs": 686,
+          "totalMs": 5522,
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL17043626W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL21745872W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=20&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL44591742W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "note": "Candidate page served at Pages origin; real book metadata except explicitly simulated SRU stall. No actual iPhone Safari or Firebase writes."
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "author via auto, catalog and actual ISBN verification",
+        "attachment": "live-book-observation",
+        "data": {
+          "scenario": {
+            "name": "author via auto, catalog and actual ISBN verification",
+            "text": "Greg McKeown",
+            "kind": "inauthor",
+            "provider": "auto",
+            "source": "catalog"
+          },
+          "requests": [
+            "https://growth1invest-bot.github.io/minna-no-hondana/index-v121.html",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-ui.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/firebase-v12-config.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-firebase.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-controller.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-data.mjs",
+            "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=creator%3D%22Greg+McKeown%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+            "https://api.openbd.jp/v1/get?isbn=9784761270438",
+            "https://openlibrary.org/search.json?author=Greg+McKeown&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+            "https://openlibrary.org/works/OL17043626W/editions.json?limit=50",
+            "https://ndlsearch.ndl.go.jp/api/opensearch?creator=Greg+McKeown&dpid=iss-ndl-opac&cnt=20&idx=1",
+            "https://openlibrary.org/works/OL21745872W/editions.json?limit=50",
+            "https://openlibrary.org/search.json?author=Greg+McKeown&offset=20&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+            "https://openlibrary.org/works/OL44591742W/editions.json?limit=50"
+          ],
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL17043626W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL21745872W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?author=Greg+McKeown&offset=20&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/works/OL44591742W/editions.json?limit=50",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "start": 1796114672044,
+          "ndlSuppressedAfterObserved429": true,
+          "elapsedMs": 8104,
+          "status": "passed",
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：通信エラー（接続またはCORS）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持Open Library：該当する版なし（取得書誌 21件）",
+          "metadataRequests": 8
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+        "attachment": "live-book-evidence",
+        "data": {
+          "scenario": {
+            "name": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+            "text": "エッセンシャル思考",
+            "kind": "all",
+            "provider": "auto",
+            "source": "catalog",
+            "stall": true
+          },
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：タイムアウト（12秒）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）Open Library：該当する版なし（取得書誌 0件）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持",
+          "metadataRequests": 4,
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:44:10.180Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 1/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:10.182Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 2/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:10.689Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 1 / 表示可能 1",
+              "ms": 508
+            },
+            {
+              "time": "2026-12-01T08:44:12.384Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 3/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:12.712Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 0 / 表示可能 0",
+              "ms": 1331
+            },
+            {
+              "time": "2026-12-01T08:44:22.202Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "タイムアウト（12秒）",
+              "ms": 12023
+            },
+            {
+              "time": "2026-12-01T08:44:22.203Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 4/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:22.216Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "通信エラー（接続またはCORS）",
+              "ms": 14
+            }
+          ],
+          "localBooks": 0,
+          "oldKey": null,
+          "newKey": null,
+          "firstCandidateMs": 1086,
+          "totalMs": 13514,
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "note": "Candidate page served at Pages origin; real book metadata except explicitly simulated SRU stall. No actual iPhone Safari or Firebase writes."
+        }
+      },
+      {
+        "project": "iphone-webkit",
+        "title": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+        "attachment": "live-book-observation",
+        "data": {
+          "scenario": {
+            "name": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+            "text": "エッセンシャル思考",
+            "kind": "all",
+            "provider": "auto",
+            "source": "catalog",
+            "stall": true
+          },
+          "requests": [
+            "https://growth1invest-bot.github.io/minna-no-hondana/index-v121.html",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-ui.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/firebase-v12-config.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-firebase.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-controller.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-data.mjs",
+            "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+            "https://api.openbd.jp/v1/get?isbn=9784761270438",
+            "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+            "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1",
+            "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+            "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&dpid=iss-ndl-opac&cnt=20&idx=1"
+          ],
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "start": 1796114647389,
+          "ndlSuppressedAfterObserved429": true,
+          "elapsedMs": 15391,
+          "status": "passed",
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：タイムアウト（12秒）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）Open Library：該当する版なし（取得書誌 0件）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持",
+          "metadataRequests": 4
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+        "attachment": "live-book-evidence",
+        "data": {
+          "scenario": {
+            "name": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+            "text": "エッセンシャル思考",
+            "kind": "all",
+            "provider": "auto",
+            "source": "catalog",
+            "stall": true
+          },
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：タイムアウト（12秒）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）Open Library：該当する版なし（取得書誌 0件）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持",
+          "metadataRequests": 4,
+          "diagnostics": [
+            {
+              "time": "2026-12-01T08:44:44.471Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 1/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:44.474Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 2/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:44.744Z",
+              "provider": "openbd",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 1 / 表示可能 1",
+              "ms": 272
+            },
+            {
+              "time": "2026-12-01T08:44:46.676Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 3/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:46.905Z",
+              "provider": "openlibrary",
+              "isbns": [],
+              "result": "search-complete",
+              "reason": "取得書誌 0 / 表示可能 0",
+              "ms": 1234
+            },
+            {
+              "time": "2026-12-01T08:44:56.471Z",
+              "provider": "ndl",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "タイムアウト（12秒）",
+              "ms": 12001
+            },
+            {
+              "time": "2026-12-01T08:44:56.471Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-request",
+              "reason": "検索要求 4/10",
+              "ms": 0
+            },
+            {
+              "time": "2026-12-01T08:44:56.475Z",
+              "provider": "ndl-opensearch",
+              "isbns": [],
+              "result": "search-failed",
+              "reason": "通信エラー（接続またはCORS）",
+              "ms": 4
+            }
+          ],
+          "localBooks": 0,
+          "oldKey": null,
+          "newKey": null,
+          "firstCandidateMs": 601,
+          "totalMs": 12550,
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "note": "Candidate page served at Pages origin; real book metadata except explicitly simulated SRU stall. No actual iPhone Safari or Firebase writes."
+        }
+      },
+      {
+        "project": "ipad-webkit",
+        "title": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+        "attachment": "live-book-observation",
+        "data": {
+          "scenario": {
+            "name": "hybrid: simulated NDL SRU stall with actual alternative metadata",
+            "text": "エッセンシャル思考",
+            "kind": "all",
+            "provider": "auto",
+            "source": "catalog",
+            "stall": true
+          },
+          "requests": [
+            "https://growth1invest-bot.github.io/minna-no-hondana/index-v121.html",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-ui.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/firebase-v12-config.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-firebase.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-controller.mjs",
+            "https://growth1invest-bot.github.io/minna-no-hondana/cloud/v12-data.mjs",
+            "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+            "https://api.openbd.jp/v1/get?isbn=9784761270438",
+            "https://openlibrary.org/api/books?bibkeys=ISBN%3A9784761270438&format=json&jscmd=data",
+            "https://books.google.com/books?jscmd=viewapi&bibkeys=ISBN%3A9784761270438%2CISBN%3A4761270438&callback=__hondanaCover1",
+            "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+            "https://ndlsearch.ndl.go.jp/api/opensearch?any=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&dpid=iss-ndl-opac&cnt=20&idx=1"
+          ],
+          "responses": [
+            {
+              "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+              "status": 200,
+              "cors": "*"
+            },
+            {
+              "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&offset=0&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.cover_i%2Ceditions.by_statement%2Ceditions.author_name%2Ceditions.publishers%2Ceditions.publish_date",
+              "status": 200,
+              "cors": "*"
+            }
+          ],
+          "start": 1796114681506,
+          "ndlSuppressedAfterObserved429": true,
+          "elapsedMs": 15042,
+          "status": "passed",
+          "items": [
+            {
+              "title": "エッセンシャル思考 : 最少の時間で成果を最大にする",
+              "author": "Greg McKeown・高橋璃子",
+              "isbns": [
+                "9784761270438"
+              ],
+              "languages": [
+                "jpn"
+              ],
+              "source": "catalog",
+              "confirmedSources": [
+                "openbd"
+              ]
+            }
+          ],
+          "providers": "確認済みカタログ（8冊・書誌は端末内）：1件。収録済み8冊だけの固定書誌です。NDLサーチ（SRU）：タイムアウト（12秒）・取得済み候補は保持openBD：候補 1件（同一ISBNは統合）Open Library：該当する版なし（取得書誌 0件）NDLサーチ（OpenSearch）：通信エラー（接続またはCORS）・取得済み候補は保持",
+          "metadataRequests": 4
+        }
+      }
+    ]
+  },
+  "node": {
+    "passed": 39,
+    "failed": 0,
+    "durationMs": 480.101699
+  },
+  "firestoreRulesEmulator": {
+    "passed": 32,
+    "failed": 0,
+    "durationMs": 10591.358878
+  },
+  "httpProbes": [
+    {
+      "name": "ndl-title",
+      "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=title%3D%22%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=20&startRecord=1&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+      "status": 200,
+      "seconds": 4.899,
+      "cors": null,
+      "error": ""
+    },
+    {
+      "name": "google-title",
+      "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3A%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&maxResults=20&printType=books&langRestrict=ja",
+      "status": 429,
+      "seconds": 0.254,
+      "cors": null,
+      "error": ""
+    },
+    {
+      "name": "library-title",
+      "url": "https://openlibrary.org/search.json?q=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.author_name",
+      "status": 200,
+      "seconds": 0.523,
+      "cors": null,
+      "error": ""
+    },
+    {
+      "name": "openbd-isbn",
+      "url": "https://api.openbd.jp/v1/get?isbn=9784761270438",
+      "status": 200,
+      "seconds": 0.513,
+      "cors": null,
+      "error": ""
+    },
+    {
+      "name": "library-isbn",
+      "url": "https://openlibrary.org/search.json?isbn=9784761270438&limit=20&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.author_name",
+      "status": 200,
+      "seconds": 0.301,
+      "cors": null,
+      "error": ""
+    },
+    {
+      "name": "ndl-opensearch",
+      "url": "https://ndlsearch.ndl.go.jp/api/opensearch?title=%E3%82%A8%E3%83%83%E3%82%BB%E3%83%B3%E3%82%B7%E3%83%A3%E3%83%AB%E6%80%9D%E8%80%83&dpid=iss-ndl-opac&cnt=5",
+      "status": 200,
+      "seconds": 3.978,
+      "corsWithOrigin": "*",
+      "error": ""
+    },
+    {
+      "name": "ndl-isbn",
+      "url": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&query=isbn%3D%229784761270438%22+AND+dpid%3D%22iss-ndl-opac%22+AND+mediatype%3D%22books%22&maximumRecords=5&recordSchema=dcndl&recordPacking=xml&onlyBib=true",
+      "status": 200,
+      "seconds": 4.046,
+      "corsWithOrigin": "*",
+      "error": ""
+    },
+    {
+      "name": "library-author",
+      "url": "https://openlibrary.org/search.json?author=Greg+McKeown&limit=5&lang=ja&fields=key%2Ctitle%2Ceditions%2Ceditions.key%2Ceditions.title%2Ceditions.language%2Ceditions.isbn%2Ceditions.author_name",
+      "status": 200,
+      "seconds": 0.48,
+      "corsWithOrigin": "*",
+      "error": ""
+    },
+    {
+      "name": "ndl-author",
+      "query": "Greg McKeown",
+      "status": 429,
+      "seconds": null,
+      "retryAfter": null,
+      "note": "HTTP 429 observed; exception headers/body were not retained. No retry was made."
+    }
+  ],
+  "limitations": [
+    "Not tested on physical iPhone/iPad Safari",
+    "Candidate HTML served at Pages origin by test route; not deployed",
+    "No production Firebase login/read/write test",
+    "NDL live browser tests skipped after actual HTTP 429; no retry",
+    "Catalog contains only eight verified books; not a general Japanese index",
+    "Open Library did not return the requested Japanese title/ISBN in HTTP probes",
+    "No new real cover-image verification; openBD cover empty for target ISBN",
+    "Mock tests use synthetic APIs/images; hybrid live tests simulate NDL and use real independent APIs"
+  ]
+}
