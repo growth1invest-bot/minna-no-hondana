@@ -2,7 +2,7 @@
 const {test,expect}=require('@playwright/test');
 const fs=require('node:fs/promises'),path=require('node:path'),os=require('node:os'),crypto=require('node:crypto');
 const PROJECT='demo-hondana-v12',ROOT='http://127.0.0.1:8776',SDK='https://www.gstatic.com/firebasejs/13.4.0/';
-const AUTH='http://127.0.0.1:9099',FIRESTORE='http://127.0.0.1:8089',KEY='minna-no-hondana.v121';
+const AUTH='http://127.0.0.1:9099',FIRESTORE='http://127.0.0.1:8089',KEY='minna-no-hondana.'+(process.env.HONDANA_REGRESSION_VERSION||'v121');
 const CONFIG={apiKey:'TEST_ONLY_EMULATOR_PUBLIC_KEY',authDomain:PROJECT+'.firebaseapp.com',projectId:PROJECT,appId:'1:123456789:web:emulator-test'};
 const HASHES={
  'firebase-app.js':'26673f502611bc7b382edfee3230c70954dd5e4982779185c7b6b657b5f69737',
@@ -35,7 +35,7 @@ async function setup(page){
   return route.abort();
  });
  await page.route('**/firebase-v12-config.mjs',route=>route.fulfill({contentType:'application/javascript',body:'export const firebaseConfig='+JSON.stringify(CONFIG)}));
- await page.goto(ROOT+'/index-v121.html');
+ await page.goto(ROOT+'/index-'+(process.env.HONDANA_REGRESSION_VERSION||'v121')+'.html');
  await page.evaluate(key=>{
   const b={id:'PRIVATE_INTERNAL_ID',title:'嫌われる勇気',author:'岸見一郎・古賀史健',isbns:['9784478025819'],languages:['jpn'],type:'read',favorite:true,image:'',reading:{recommendedTagIds:['growth'],review:{text:'PRIVATE_MEMO_CANARY',visibility:'private',updatedAt:null},placement:{registrationOrder:0,position:null},addedAt:null}};
   const canvas=document.createElement('canvas');canvas.width=32;canvas.height=48;const dataUrl=canvas.toDataURL('image/jpeg');
