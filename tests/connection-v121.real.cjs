@@ -92,3 +92,141 @@ test('real SDK anonymous Firestore reads are denied without changing the local l
  const code=await page.evaluate(async({SDK})=>{const a=await import(SDK+'firebase-app.js'),s=await import(SDK+'firebase-firestore.js?original');try{await s.getDocFromServer(s.doc(s.getFirestore(a.getApp('hondana-v12')),'users','not-a-real-user','sync','head'));return 'allowed'}catch(e){return e.code}},{SDK});
  expect(code).toBe('permission-denied');await expect(page.locator('#cloud-upload')).toBeDisabled();expect(await page.evaluate(()=>hondanaV12Local.read())).toEqual(before);assertNoProductionCalls(network);
 });
+
+if(process.env.HONDANA_REGRESSION_VERSION==='v13'){
+ async function verifyAccount(page,request,email){
+  await signup(page,email);
+  await verify(page,request,email);
+  await page.locator('#cloud-refresh-user').click();
+  await expect(page.locator('#cloud-user')).toContainText('確認済み');
+ }
+ async function openProfileAndDraft(page){
+  await page.locator('[data-view="profile"]').click();
+  await page.locator('#profile-nickname').fill('テスト読書家');
+  await page.locator('#profile-bio').fill('公開する紹介');
+  await page.locator('#approve-profile').check();
+  await page.locator('#profile-form button').click();
+  await page.getByRole('checkbox',{name:'嫌われる勇気を公開対象にする',exact:true}).check();
+  await page.getByRole('checkbox',{name:/嫌われる勇気の.*を公開/}).check();
+ }
+ const directory=page=>page.locator('#online-entries');
+ async function list(page){
+  await page.locator('[data-view="online"]').click();
+  if(await page.locator('#online-reader').isVisible())await page.locator('#online-back').click();
+  await page.locator('#online-list').click();
+ }
+ async function confirmPublic(page){
+  await page.locator('#online-approval').check();
+  await page.locator('#online-confirm').click();
+ }
+ async function publicDB(page,action,content){
+  return page.evaluate(async({SDK,action,content})=>{
+   const [app,auth,db]=await Promise.all(['app','auth','firestore'].map(name=>import(SDK+'firebase-'+name+'.js')));
+   const instance=app.getApp('hondana-v12'),user=auth.getAuth(instance).currentUser;
+   const store=db.getFirestore(instance);
+   if(action==='update'){
+    const ref=db.doc(store,'publicShelves',user.uid);
+    const old=(await db.getDocFromServer(ref)).data();
+    await db.setDoc(ref,{...old,bio:content,revision:crypto.randomUUID().replaceAll('-',''),previousRevision:old.revision});
+    return;
+   }
+   const result=await db.getDocsFromServer(db.query(db.collection(store,'publicShelves'),db.limit(10)));
+   return result.docs.map(d=>d.data());
+  },{SDK,action,content});
+ }
+ test('two real emulator accounts publish explicitly, read, add locally, update and stop',async({page,browser,request},info)=>{
+  test.setTimeout(120000);
+  page.setDefaultTimeout(15000);
+  const ownerNetwork=await setup(page);
+  // Seed one extra book, kept private throughout the flow.
+  const original=await page.evaluate(key=>{
+   const data=hondanaV12Local.read(),hidden=structuredClone(data.books[0]);
+   hidden.id='NONPUBLIC_ID';hidden.title='NONPUBLIC_TITLE';hidden.isbns=['9784761270438'];
+   hidden.reading.placement.registrationOrder=1;hidden.reading.coverOverride=null;
+   data.books.push(hidden);data.manualOrder.read.push(hidden.id);
+   const raw=JSON.stringify(data);localStorage.setItem(key,raw);return raw;
+  },KEY);
+  await page.reload();await connect(page);
+  await verifyAccount(page,request,'owner-public-'+info.project.name+'@example.test');
+  const other=await browser.newContext({viewport:page.viewportSize(),isMobile:true,hasTouch:true});
+  try{
+   const reader=await other.newPage(),readerNetwork=await setup(reader);
+   reader.setDefaultTimeout(15000);
+   await signup(reader,'reader-public-'+info.project.name+'@example.test');
+   await list(reader);
+   await expect(reader.locator('#online-directory-message')).toContainText('メール確認済み');
+   await verify(reader,request,'reader-public-'+info.project.name+'@example.test');
+   await reader.locator('#online-reader-login').click();
+   await reader.locator('#cloud-refresh-user').click();
+   await expect(reader.locator('#cloud-user')).toContainText('確認済み');
+   // Clear the reader fixture only in the reader's own local browser context.
+   await reader.evaluate(key=>localStorage.removeItem(key),KEY);await reader.reload();
+   await connect(reader);await expect(reader.locator('#cloud-user')).toContainText('確認済み');
+   await openProfileAndDraft(page);
+   await list(reader);
+   await expect(reader.locator('#online-directory-message')).toHaveText('公開本棚はまだありません。');
+   await page.locator('#online-check').click();await expect(page.locator('#online-state')).toContainText('未公開');
+   await expect(page.locator('#online-preview')).toBeEnabled();
+   await page.locator('#online-preview').click();
+   await expect(page.locator('#online-confirm-books')).toContainText('嫌われる勇気');
+   await expect(page.locator('#online-confirm-books')).not.toContainText('NONPUBLIC_TITLE');
+   await expect(page.locator('#online-confirm')).toBeDisabled();
+   await page.locator('#online-close').click();
+   expect(await publicDB(reader,'list')).toEqual([]);
+   await page.locator('#online-preview').click();await confirmPublic(page);
+   await expect(page.locator('#online-state')).toContainText('公開中（1冊');
+   const published=await publicDB(reader,'list');
+   expect(published).toHaveLength(1);
+   const {revision,previousRevision,...actual}=published[0];
+   expect(revision).toMatch(/^[a-f0-9]{32}$/);expect(previousRevision).toBe('');
+   expect(actual).toEqual({nickname:'テスト読書家',bio:'公開する紹介',books:[{
+    title:'嫌われる勇気',author:'岸見一郎・古賀史健',isbn:'9784478025819',reading:'favorite:04'
+   }]});
+   expect(JSON.stringify(published)).not.toMatch(/PRIVATE_|NONPUBLIC_|base64|example\.test|data:image/);
+   await list(reader);await directory(reader).getByRole('button',{name:'テスト読書家（1冊）'}).click();
+   await expect(reader.locator('#online-reader-title')).toContainText('テスト読書家');
+   await reader.getByRole('button',{name:'読みたい本に追加'}).click();
+   await expect(reader.getByRole('button',{name:'登録済み'})).toBeDisabled();
+   const imported=await reader.evaluate(()=>hondanaV12Local.read().books);
+   expect(imported).toHaveLength(1);
+   expect(imported[0]).toMatchObject({title:'嫌われる勇気',isbns:['9784478025819'],type:'want',favorite:false,reading:{review:{text:''},recommendedTagIds:[]}});
+   expect(JSON.stringify(imported)).not.toMatch(/テスト読書家|PRIVATE_|base64/);
+   await page.getByRole('checkbox',{name:'嫌われる勇気を公開対象にする',exact:true}).uncheck();
+   await expect(page.locator('#online-state')).toContainText('異なります');
+   expect((await publicDB(reader,'list'))[0].books).toHaveLength(1);
+   await page.locator('#online-preview').click();await confirmPublic(page);
+   await expect(page.locator('#online-state')).toContainText('公開中（0冊');
+   expect((await publicDB(reader,'list'))[0].books).toHaveLength(0);
+   await page.locator('#online-stop').click();await confirmPublic(page);
+   await expect(page.locator('#online-state')).toContainText('未公開');
+   await list(reader);await expect(reader.locator('#online-directory-message')).toHaveText('公開本棚はまだありません。');
+   await reader.reload();await connect(reader);expect(await reader.evaluate(()=>hondanaV12Local.read().books)).toEqual(imported);
+   const owner=await page.evaluate(()=>hondanaV12Local.read());
+   expect(owner.books).toEqual(JSON.parse(original).books);
+   // Re-publication opens a fresh unchecked confirmation and still needs a click.
+   await page.locator('#online-preview').click();
+   await expect(page.locator('#online-approval')).not.toBeChecked();
+   await expect(page.locator('#online-confirm')).toBeDisabled();
+   expect(await publicDB(reader,'list')).toEqual([]);
+   assertNoProductionCalls(ownerNetwork.concat(readerNetwork));
+  }finally{await other.close()}
+ });
+ test('a concurrent update invalidates the owner preview and preserves the newer publication',async({page,request},info)=>{
+  test.setTimeout(90000);
+  await setup(page);
+  await verifyAccount(page,request,'owner-conflict-'+info.project.name+'@example.test');
+  await openProfileAndDraft(page);
+  await page.locator('#online-check').click();await expect(page.locator('#online-preview')).toBeEnabled();
+  await page.locator('#online-preview').click();await confirmPublic(page);
+  await expect(page.locator('#online-state')).toContainText('公開中');
+  // Update the public document after opening the stop preview, simulating a second device.
+  await page.locator('#online-stop').click();
+  await publicDB(page,'update','別端末から更新');
+  await confirmPublic(page);
+  await expect(page.locator('#online-owner-message')).toContainText('公開状態が変わりました');
+  await expect(page.locator('#online-state')).toContainText('未確認');
+  expect((await publicDB(page,'list'))[0].bio).toBe('別端末から更新');
+  await page.locator('#online-check').click();await expect(page.locator('#online-state')).toContainText('異なります');
+  await page.locator('#online-view-published').click();await expect(page.locator('#online-confirm-bio')).toHaveText('別端末から更新');
+ });
+}

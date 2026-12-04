@@ -39,6 +39,64 @@ service cloud.firestore {
     allow delete: if owner(uid) && get(snapshotPath(uid,gen)).data.state=='staging' && (!exists(headPath(uid))||get(headPath(uid)).data.generation!=gen);
    }
   }
+  // Public shelves are separate from owner-only sync and contain no private record fields.
+  function verifiedReader() {
+   return request.auth != null && request.auth.token.email_verified == true;
+  }
+  function publicBook(d) {
+   // Field accesses require each named field. Type-specific methods fail closed.
+   return d.keys().size()==4
+    && d.title.matches('(?s)^.{1,300}$')
+    && d.author.matches('(?s)^.{1,200}$')
+    && d.isbn.matches('^(97[89][0-9]{10})?$')
+    && d.reading.matches('^(read|want|favorite):[0-9a-f]{2}$');
+  }
+  function publicBooks(v) {
+   // Rules have no loops. Check every position, including the last possible book.
+   let n = v.size();
+   return n<=20
+    && (n<1 || publicBook(v[0]))
+    && (n<2 || publicBook(v[1]))
+    && (n<3 || publicBook(v[2]))
+    && (n<4 || publicBook(v[3]))
+    && (n<5 || publicBook(v[4]))
+    && (n<6 || publicBook(v[5]))
+    && (n<7 || publicBook(v[6]))
+    && (n<8 || publicBook(v[7]))
+    && (n<9 || publicBook(v[8]))
+    && (n<10 || publicBook(v[9]))
+    && (n<11 || publicBook(v[10]))
+    && (n<12 || publicBook(v[11]))
+    && (n<13 || publicBook(v[12]))
+    && (n<14 || publicBook(v[13]))
+    && (n<15 || publicBook(v[14]))
+    && (n<16 || publicBook(v[15]))
+    && (n<17 || publicBook(v[16]))
+    && (n<18 || publicBook(v[17]))
+    && (n<19 || publicBook(v[18]))
+    && (n<20 || publicBook(v[19]));
+  }
+  function publicShelf(d) {
+   return d.keys().hasAll(['nickname','bio','books','revision','previousRevision'])
+    && d.keys().hasOnly(['nickname','bio','books','revision','previousRevision'])
+    && d.nickname is string && d.nickname.size()>0 && d.nickname.size()<=40
+    && d.bio is string && d.bio.size()<=500
+    && d.revision is string && generation(d.revision)
+    && d.previousRevision is string
+    && d.books is list && publicBooks(d.books);
+  }
+  match /publicShelves/{uid} {
+   allow get: if verifiedReader();
+   allow list: if verifiedReader() && request.query.limit != null
+    && request.query.limit>0 && request.query.limit<=10
+    && (request.query.offset == null || request.query.offset == 0);
+   allow create: if owner(uid) && publicShelf(request.resource.data)
+    && request.resource.data.previousRevision=='';
+   allow update: if owner(uid) && publicShelf(request.resource.data)
+    && request.resource.data.previousRevision==resource.data.revision
+    && request.resource.data.revision!=resource.data.revision;
+   allow delete: if owner(uid);
+  }
   match /{document=**} { allow read,write: if false; }
  }
 }

@@ -1,7 +1,8 @@
 const {test,expect}=require('@playwright/test');
 const {N,R,O,B,ISBN,TITLE,xml,rss,library,openbd}=require('./search-v121.helpers.cjs');
 
-const KEY='minna-no-hondana.v122',OLD='minna-no-hondana.v121';
+const version=process.env.HONDANA_REGRESSION_VERSION||'v122';
+const KEY='minna-no-hondana.'+version,OLD='minna-no-hondana.'+(version==='v13'?'v122':'v121');
 const dialog=page=>page.locator('#search-dialog');
 const cards=page=>page.locator('.result');
 const status=page=>page.locator('#search-message');
@@ -13,7 +14,7 @@ test.beforeEach(async({page})=>{
  await page.route(R,r=>r.fulfill({contentType:'application/xml',body:rss()}));
  await page.route(O,r=>r.fulfill({json:{numFound:0,docs:[]}}));
  await page.route(B,r=>r.fulfill({json:[]}));
- await page.goto('/index-v122.html');
+ await page.goto('/index-'+version+'.html');
 });
 
 async function begin(page,term='エッセンシャル思考'){
@@ -175,7 +176,7 @@ test('ISBN controls are optional and provider controls are absent',async({page})
  await noDiagnostics(page);
 });
 
-test('v121 data migrate with private fields, backup schema and old key preserved',async({page})=>{
+test('previous version data migrate with private fields, backup schema and old key preserved',async({page})=>{
  const original=await page.evaluate(OLD=>{
   const b={id:'old',title:'引き継ぐ本',author:'著者',type:'read',languages:['jpn'],isbns:[],image:'',favorite:true};
   const book=withReading(b,0);
