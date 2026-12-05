@@ -93,7 +93,7 @@ test('real SDK anonymous Firestore reads are denied without changing the local l
  expect(code).toBe('permission-denied');await expect(page.locator('#cloud-upload')).toBeDisabled();expect(await page.evaluate(()=>hondanaV12Local.read())).toEqual(before);assertNoProductionCalls(network);
 });
 
-if(process.env.HONDANA_REGRESSION_VERSION==='v13'){
+if(['v13','v131'].includes(process.env.HONDANA_REGRESSION_VERSION)){
  async function verifyAccount(page,request,email){
   await signup(page,email);
   await verify(page,request,email);
