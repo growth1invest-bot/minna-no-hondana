@@ -2,7 +2,7 @@ const {test,expect}=require('@playwright/test');
 const {N,R,O,B,ISBN,TITLE,xml,rss,library,openbd}=require('./search-v121.helpers.cjs');
 
 const version=process.env.HONDANA_REGRESSION_VERSION||'v122';
-const KEY='minna-no-hondana.'+version,OLD='minna-no-hondana.'+(version==='v13'?'v122':'v121');
+const KEY='minna-no-hondana.'+version,OLD='minna-no-hondana.'+({v131:'v13',v13:'v122'}[version]||'v121');
 const dialog=page=>page.locator('#search-dialog');
 const cards=page=>page.locator('.result');
 const status=page=>page.locator('#search-message');
