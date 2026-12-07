@@ -100,9 +100,18 @@ struct BookHomeView: View {
                 } else {
                     List {
                         if model.saved.isEmpty {
-                            ContentUnavailableView("本棚はまだ空です",
-                                systemImage: "books.vertical",
-                                description: Text("「本を探す」で登録してください。"))
+                            VStack(spacing: 10) {
+                                Image(systemName: "books.vertical")
+                                    .font(.largeTitle)
+                                    .foregroundStyle(.secondary)
+                                Text("本棚はまだ空です")
+                                    .font(.headline)
+                                Text("「本を探す」で登録してください。")
+                                    .font(.subheadline)
+                                    .foregroundStyle(.secondary)
+                            }
+                            .frame(maxWidth: .infinity)
+                            .padding(.vertical, 36)
                         } else {
                             ForEach(model.saved) { book in
                                 VStack(alignment: .leading, spacing: 5) {
