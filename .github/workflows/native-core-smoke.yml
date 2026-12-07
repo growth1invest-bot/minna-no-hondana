@@ -1,0 +1,17 @@
+name: Native iOS core smoke (Linux, not an iOS build)
+on:
+  pull_request:
+    paths:
+      - 'native-ios/**'
+      - '.github/workflows/native-core-smoke.yml'
+  workflow_dispatch:
+
+jobs:
+  native-core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check native storage/model (no Apple SDK)
+        run: |
+          swiftc native-ios/MinnaNoHondana.swiftpm/BookCore.swift native-ios/tests/CoreSmoke.swift -o /tmp/hondana-native-core-smoke
+          /tmp/hondana-native-core-smoke
